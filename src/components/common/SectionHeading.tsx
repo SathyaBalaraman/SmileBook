@@ -1,0 +1,1 @@
+export function SectionHeading({label,title,center=false}:{label:string;title:string;center?:boolean}){return <div className={center?'text-center':''}><p className="eyebrow mb-5 text-gold">{label}</p><h2 className="h-section">{title}</h2></div>}

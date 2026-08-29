@@ -1,0 +1,1 @@
+import { Link } from 'react-router-dom';export default function NotFoundPage(){return <section className="grid min-h-screen place-items-center px-5 text-center"><div><p className="eyebrow text-gold">404 · Frame not found</p><h1 className="h-title mt-6">This Story<br/>Is Elsewhere.</h1><Link className="btn mt-10" to="/">Return Home</Link></div></section>}
